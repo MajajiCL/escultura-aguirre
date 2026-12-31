@@ -5,7 +5,7 @@ LUN 4 ENE
    Historia:    Historia 1 · Todo el peso en este casco
 
 MAR 5 ENE
-   Publicación: —
+   Publicación: Reel 1 · Primero hay que perderlo
    Historia:    Historia 7 · Noche de Reyes
 
 MIÉ 6 ENE
@@ -21,7 +21,7 @@ VIE 8 ENE
    Historia:    Historia 4 · El taller se visita con cita
 
 SÁB 9 ENE
-   Publicación: —
+   Publicación: Reel 2 · Faltan nueve golpes
    Historia:    Historia 3 · ¿Quién falta entre estas alas?
 
 DOM 10 ENE
@@ -49,7 +49,7 @@ VIE 15 ENE
    Historia:    Historia 4 · El taller se visita con cita
 
 SÁB 16 ENE
-   Publicación: —
+   Publicación: Reel 3 · Tenía 12 años
    Historia:    Historia 1 · Todo el peso en este casco
 
 DOM 17 ENE
